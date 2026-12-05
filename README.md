@@ -10,7 +10,7 @@
 
 ***DNI LIST.***
 
-***1. @FrazzledFur / M*ggot . gourdy yumeshipper and made nsfw art of gourdy .***
+***1. @FrazzledFur / Maggot . gourdy yumeshipper and made nsfw art of gourdy .***
 
 ***2. @Pupycorn/@Codypupp . Is Karin . (Karin liked a minor when they were an adult btw .)***
 
