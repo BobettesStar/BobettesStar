@@ -4,6 +4,8 @@
 
 ***I am a demiboy , sometimes a demigirl , I'm also aroace and bisexual !***
 
+<img width="736" height="720" alt="73ba99a814cdfc2732d2aa387819233f" src="https://github.com/user-attachments/assets/dbf02d67-2889-40c5-8520-f8fa24892816" />
+
 ***dni : transphobes , pro shippers, dark shippers, racists, homophobes, qwel & rox supporters and skin stealers .***
 
 ***DNI LIST.***
