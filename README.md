@@ -4,7 +4,7 @@
 
 ***I am a demiboy , sometimes a demigirl , I'm also aroace and bisexual !***
 
-***dni : transphobes , pro shippers, dark shippers, racists, homophobes, qw*l & r*x supporters and skin stealers .***
+***dni : transphobes , pro shippers, dark shippers, racists, homophobes, qwel & rox supporters and skin stealers .***
 
 ***DNI LIST.***
 ***1. @FrazzledFur / M*ggot . gourdy yumeshipper and made nsfw art of gourdy .***
