@@ -1,6 +1,8 @@
 ***ᯓ***
 
-***Bobette kin . C+h and bmf pls ! Ი𐑼***
+***I'm Ellie or Bobette ! but dont call me Ellie unless friends !***
+
+***I'm a bobette kin . C+h and bmf pls ! Ი𐑼***
 
 ***I am a demiboy , sometimes a demigirl , I'm also aroace and bisexual !***
 
