@@ -17,3 +17,5 @@
 ***2. @Pupycorn/@Codypupp . Is Karin . (Karin liked a minor when they were an adult btw .)***
 
 <img width="736" height="733" alt="28175e815a841cf7e9a0c6e6fa2e9fff" src="https://github.com/user-attachments/assets/159fae09-f8ff-4abc-ae0f-206aeba72465" />
+
+<img width="36" height="36" alt="88ba8680616b0d2b2f5859ea67d9c14f" src="https://github.com/user-attachments/assets/04f25c15-6879-4b28-bc99-8ef35deb20aa" /> hi there 👀
