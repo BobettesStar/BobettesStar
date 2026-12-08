@@ -1,5 +1,7 @@
 ***ᯓ***
 
+<img width="98" height="98" alt="7f256d497d2fed415c25fdc522c17b3f" src="https://github.com/user-attachments/assets/125a400e-aecf-425f-be70-3bc9712782a1" />
+
 ***I'm Ellie or Bobette ! but dont call me Ellie unless friends !***
 
 ***I'm a bobette kin . C+h and bmf pls ! Ი𐑼***
