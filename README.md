@@ -15,5 +15,3 @@
 ***1. @FrazzledFur / Maggot . gourdy yumeshipper and made nsfw art of gourdy .***
 
 ***2. @Pupycorn/@Codypupp . Is Karin . (Karin liked a minor when they were an adult btw .)***
-
-<img width="36" height="36" alt="88ba8680616b0d2b2f5859ea67d9c14f" src="https://github.com/user-attachments/assets/04f25c15-6879-4b28-bc99-8ef35deb20aa" /> hi spoke 👀
