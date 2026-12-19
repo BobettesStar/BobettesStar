@@ -8,7 +8,7 @@
 
 <img width="1000" height="1000" alt="Untitled167_20261213222223" src="https://github.com/user-attachments/assets/b183c71e-5f6f-4440-ac0e-e64e75cf0b55" />
 
-***dni : transphobes , pro shippers (unless @HenryTheHorrid), dark shippers, racists, homophobes, qwel & rox supporters and skin stealers .***
+***dni : transphobes , dark shippers, racists, homophobes, qwel & rox supporters and skin stealers .***
 
 ***DNI LIST.***
 
